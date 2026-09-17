@@ -1,18 +1,110 @@
-# 💫 About Me:
-🔭 I’m currently working on<br><br>Data Science & Machine Learning projects (EDA, prediction models, RAG systems)<br><br>Verilog-based digital design projects (FIFO, controllers, CNN hardware basics)<br><br>👯 I’m looking to collaborate on<br><br>Data Science / ML projects<br><br>FPGA, Verilog, or hardware-accelerated ML projects<br><br>Research-oriented mini projects<br><br>🤝 I’m looking for help with<br><br>Advanced Machine Learning concepts<br><br>Deploying ML models on FPGA / edge hardware<br><br>Writing and publishing technical papers<br><br>🌱 I’m currently learning<br><br>Machine Learning , Deep Learning and GenAI<br><br>Data Visualization (Matplotlib, Seaborn, Tableau)<br><br>Digital Design, FPGA, and VLSI fundamentals<br><br>💬 Ask me about<br><br>Data Analysis & EDA in Python<br><br>Verilog and Digital Electronics<br><br>Combining EC fundamentals with AI/ML<br><br>⚡ Fun fact<br><br>I enjoy breaking down complex engineering concepts into simple explanations and love exploring how AI meets hardware 🚀
+# 👋 Hi, I'm Nem Desai
 
+### Electronics & Communication Engineering | Data Science | AI/ML | Digital Design
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nem__desai__26) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Nemdesai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nemdesai1102@gmail.com) 
+I'm a **B.Tech. Electronics & Communication Engineering student at Nirma University (2023–2027)** with a **minor in Data Science**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=flat&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Nemdesai26&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Nemdesai26&theme=cobalt&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nemdesai26&theme=cobalt&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I enjoy working at the intersection of **hardware, software, data, and AI** — from RTL and FPGA design to machine learning systems and data-driven applications.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+> **My focus:** Build practical systems, understand how they work from first principles, and explore how **AI can meet hardware**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 🔭 What I'm Interested In
+
+- 🤖 Machine Learning, Deep Learning & Generative AI
+- 📊 Data Science, EDA & Predictive Analytics
+- 💻 Digital Design, Verilog/SystemVerilog & RTL
+- ⚡ FPGA, VLSI & Hardware-Accelerated ML
+- 🔌 Embedded Systems, IoT & Edge AI
+- 🧠 Computer Architecture & Hardware Design
+
+---
+
+## 🚀 Project Portfolio
+
+| Area | Projects |
+|---|---|
+| 🤖 **AI / ML** | ATS Resume Screener & Optimizer · RAG Chatbot · NASA Asteroid Classification |
+| 📊 **Data Science** | F1 Driver Championship Analysis · Stock Market Trend Analysis |
+| 🔌 **IoT / Edge AI** | Predictive Maintenance System · EcoSense Environmental Monitoring |
+| ⚡ **Digital / Hardware** | APB Protocol Design & Verification · Two-Level Cache Controller · Synchronous/Asynchronous FIFO |
+| 🛰️ **Image Processing** | Moon/Mars Crater Detection using MATLAB |
+| 🚁 **Embedded / Communication** | ESP32 Drone Communication System |
+
+### ⭐ Featured Project — ATS Resume Screener
+
+An AI-powered resume screening system that compares a resume with a Job Description using **SBERT semantic similarity, skill overlap, keyword matching and XGBoost**, followed by an adaptive skill-gap penalty and Gemini-powered improvement suggestions.
+
+### ⭐ Featured Project — IoT Predictive Maintenance
+
+An end-to-end **Edge AI** system using ESP32 and vibration sensors to detect abnormal equipment behavior, with MQTT for streaming, MongoDB for storage and Grafana for monitoring.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-222222?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-222222?style=flat-square)
+
+### 🤖 AI / Data Science
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=flat-square)
+
+### ⚡ Hardware / Embedded
+![FPGA](https://img.shields.io/badge/FPGA-8A2BE2?style=flat-square)
+![Vivado](https://img.shields.io/badge/Vivado-ED1C24?style=flat-square)
+![ModelSim](https://img.shields.io/badge/ModelSim-007ACC?style=flat-square)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square)
+
+### 🗄️ Databases / Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## 🎓 Education
+
+**Nirma University, Ahmedabad**  
+B.Tech. in Electronics & Communication Engineering  
+**Minor:** Data Science · **2023–2027**
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Machine Learning & Deep Learning
+- Generative AI and RAG systems
+- Digital Design & Verification
+- FPGA and VLSI fundamentals
+- Hardware-accelerated AI
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nem_Desai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nemdesai1102@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Nemdesai26-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nemdesai26)
+
+---
+
+### ⚡ Fun Fact
+
+I enjoy breaking down complex engineering concepts into simple explanations and exploring how **AI, data, and hardware can work together**.
